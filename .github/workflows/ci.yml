@@ -23,7 +23,7 @@ permissions:
 
 jobs:
   ci:
-    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@9d2231e8357a80d0efa1ed2f62522c69bcf37b70 # main (agl-ci 9d2231e: a kas file next to every image)
+    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@2c1c661152d234206ee9e8e5d6c43c00b0a9ead8 # main (agl-ci 2c1c661: builder from the latest Debian)
     with:
       repo: meta-agl
       tier: ${{ inputs.tier }}
@@ -33,7 +33,7 @@ jobs:
   # download cache and the source mirror hold them.
   fetch:
     if: github.event_name == 'schedule'
-    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@9d2231e8357a80d0efa1ed2f62522c69bcf37b70 # main (agl-ci 9d2231e: a kas file next to every image)
+    uses: dl9pf-agl/agl-ci/.github/workflows/layer-ci.yml@2c1c661152d234206ee9e8e5d6c43c00b0a9ead8 # main (agl-ci 2c1c661: builder from the latest Debian)
     with:
       repo: meta-agl
       tier: dispatch
