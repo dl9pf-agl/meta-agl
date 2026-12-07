@@ -4,7 +4,7 @@ name: ci
 on:
   pull_request:
   schedule:
-    - cron: '17 1 * * *'   # nightly on the default branch, 01:17 UTC
+    - cron: '17 17 * * *'   # nightly on the default branch, 17:17 UTC (GitHub starts it about 8 h late, so about 01:00 UTC)
   workflow_dispatch:
     inputs:
       tier:
